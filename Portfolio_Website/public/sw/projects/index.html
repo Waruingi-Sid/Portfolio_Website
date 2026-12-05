@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="sw">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>Miradi · My$t1cH@cKs</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Waruingi Sidney">
+<meta name="description" content="
+  🛡 Mkaguzi wa Kiotomatiki wa Mipangilio na Usalama wa Mtandao
+  
+    
+    Link to heading
+  
+
+Teknolojia: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Msimbo wa Chanzo: Waruingi-Sid/Network-Automation-Auditor
+
+  Tatizo
+  
+    
+    Link to heading
+  
+
+Ukaguzi wa mikono wa mipangilio kwenye swichi, ngome za mtandao (firewalls), na vifaa vya Wi-Fi huchukua muda mrefu na huweza kukosa mabadiliko yasiyoidhinishwa.
+
+  Muundo wa Suluhisho
+  
+    
+    Link to heading
+  
+
+
+Policy-as-Code: Hukagua mipangilio ya vifaa dhidi ya mwongozo wa usalama wa YAML (SSHv2, kuzuia Telnet kwenye VTY, SNMPv3, usimbaji wa nywila, na NTP).
+Usalama wa Nywila: Huunganisha na vifaa kupitia SSH kwa kutumia Netmiko na vigezo vya mazingira (environment variables).
+Ufuatiliaji wa Mabadiliko (Drift Tracking): Hulinganisha mipangilio ya sasa na kumbukumbu za Git na kuhifadhi mabadiliko kiotomatiki.
+">
+<meta name="keywords" content="blog,developer,personal">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Miradi">
+	<meta name="twitter:description" content="🛡 Mkaguzi wa Kiotomatiki wa Mipangilio na Usalama wa Mtandao Link to heading Teknolojia: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Msimbo wa Chanzo: Waruingi-Sid/Network-Automation-Auditor
+Tatizo Link to heading Ukaguzi wa mikono wa mipangilio kwenye swichi, ngome za mtandao (firewalls), na vifaa vya Wi-Fi huchukua muda mrefu na huweza kukosa mabadiliko yasiyoidhinishwa.
+Muundo wa Suluhisho Link to heading Policy-as-Code: Hukagua mipangilio ya vifaa dhidi ya mwongozo wa usalama wa YAML (SSHv2, kuzuia Telnet kwenye VTY, SNMPv3, usimbaji wa nywila, na NTP). Usalama wa Nywila: Huunganisha na vifaa kupitia SSH kwa kutumia Netmiko na vigezo vya mazingira (environment variables). Ufuatiliaji wa Mabadiliko (Drift Tracking): Hulinganisha mipangilio ya sasa na kumbukumbu za Git na kuhifadhi mabadiliko kiotomatiki.">
+
+<meta property="og:url" content="http://localhost:1313/sw/projects/">
+	<meta property="og:site_name" content="My$t1cH@cKs">
+	<meta property="og:title" content="Miradi">
+	<meta property="og:description" content="🛡 Mkaguzi wa Kiotomatiki wa Mipangilio na Usalama wa Mtandao Link to heading Teknolojia: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Msimbo wa Chanzo: Waruingi-Sid/Network-Automation-Auditor
+Tatizo Link to heading Ukaguzi wa mikono wa mipangilio kwenye swichi, ngome za mtandao (firewalls), na vifaa vya Wi-Fi huchukua muda mrefu na huweza kukosa mabadiliko yasiyoidhinishwa.
+Muundo wa Suluhisho Link to heading Policy-as-Code: Hukagua mipangilio ya vifaa dhidi ya mwongozo wa usalama wa YAML (SSHv2, kuzuia Telnet kwenye VTY, SNMPv3, usimbaji wa nywila, na NTP). Usalama wa Nywila: Huunganisha na vifaa kupitia SSH kwa kutumia Netmiko na vigezo vya mazingira (environment variables). Ufuatiliaji wa Mabadiliko (Drift Tracking): Hulinganisha mipangilio ya sasa na kumbukumbu za Git na kuhifadhi mabadiliko kiotomatiki.">
+	<meta property="og:locale" content="sw">
+	<meta property="og:type" content="website">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/sw/projects/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+<link rel="alternate" type="application/rss+xml" href="/sw/projects/index.xml" title="My$t1cH@cKs" />
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/sw/">
+      My$t1cH@cKs
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/sw/about/">Kuhusu</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/sw/posts/">Blogu</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/sw/projects/">Miradi</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/sw/contact/">Wasiliana</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/fr/projects/">Français</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/es/projects/">Español</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/de/projects/">Deutsch</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/projects/">🇬🇧</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container list">
+  <header>
+    <h1 class="title">
+      <a class="title-link" href="http://localhost:1313/sw/projects/">Miradi</a>
+    </h1>
+  </header>
+  <h2 id="-mkaguzi-wa-kiotomatiki-wa-mipangilio-na-usalama-wa-mtandao">
+  🛡 Mkaguzi wa Kiotomatiki wa Mipangilio na Usalama wa Mtandao
+  <a class="heading-link" href="#-mkaguzi-wa-kiotomatiki-wa-mipangilio-na-usalama-wa-mtandao">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h2>
+<p><strong>Teknolojia:</strong> Python • Netmiko • YAML Policy-as-Code • GitOps • Linux<br>
+<strong>Msimbo wa Chanzo:</strong> <a href="https://https://github.com"  class="external-link" target="_blank" rel="noopener">Waruingi-Sid/Network-Automation-Auditor</a></p>
+<h3 id="tatizo">
+  Tatizo
+  <a class="heading-link" href="#tatizo">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h3>
+<p>Ukaguzi wa mikono wa mipangilio kwenye swichi, ngome za mtandao (firewalls), na vifaa vya Wi-Fi huchukua muda mrefu na huweza kukosa mabadiliko yasiyoidhinishwa.</p>
+<h3 id="muundo-wa-suluhisho">
+  Muundo wa Suluhisho
+  <a class="heading-link" href="#muundo-wa-suluhisho">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h3>
+<ol>
+<li><strong>Policy-as-Code:</strong> Hukagua mipangilio ya vifaa dhidi ya mwongozo wa usalama wa YAML (SSHv2, kuzuia Telnet kwenye VTY, SNMPv3, usimbaji wa nywila, na NTP).</li>
+<li><strong>Usalama wa Nywila:</strong> Huunganisha na vifaa kupitia SSH kwa kutumia <strong>Netmiko</strong> na vigezo vya mazingira (environment variables).</li>
+<li><strong>Ufuatiliaji wa Mabadiliko (Drift Tracking):</strong> Hulinganisha mipangilio ya sasa na kumbukumbu za Git na kuhifadhi mabadiliko kiotomatiki.</li>
+</ol>
+
+  <ul>
+    
+  </ul>
+  
+
+
+
+
+
+
+</section>
+
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+      2019 -
+    
+    2026
+     Waruingi Sidney 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>Projekte · My$t1cH@cKs</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Waruingi Sidney">
+<meta name="description" content="
+  🛡 Automatisierter Netzwerk-Konfigurations- &amp; Compliance-Auditor
+  
+    
+    Link zu Überschrift
+  
+
+Tech-Stack: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Quellcode: Waruingi-Sid/Network-Automation-Auditor
+
+  Problemstellung
+  
+    
+    Link zu Überschrift
+  
+
+Manuelle Konfigurationsprüfungen auf Switches, Firewalls und Access Points sind zeitaufwendig und übersehen oft unautorisierte Änderungen (Configuration Drift).
+
+  Lösungsarchitektur
+  
+    
+    Link zu Überschrift
+  
+
+
+Policy-as-Code: Prüft Gerätekonfigurationen gegen eine YAML-Sicherheitsrichtlinie (SSHv2, Telnet-Sperre auf VTY, SNMPv3, Passwortverschlüsselung, NTP).
+Sichere Authentifizierung: SSH-Verbindung über Netmiko mittels Umgebungsvariablen statt Klartext-Passwörtern.
+Drift-Erkennung: Vergleicht aktive Konfigurationen mit Git-Snapshots per Unified Diff und protokolliert Änderungen automatisch.
+">
+<meta name="keywords" content="blog,developer,personal">
+
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Projekte">
+	<meta name="twitter:description" content="🛡 Automatisierter Netzwerk-Konfigurations- &amp; Compliance-Auditor Link zu Überschrift Tech-Stack: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Quellcode: Waruingi-Sid/Network-Automation-Auditor
+Problemstellung Link zu Überschrift Manuelle Konfigurationsprüfungen auf Switches, Firewalls und Access Points sind zeitaufwendig und übersehen oft unautorisierte Änderungen (Configuration Drift).
+Lösungsarchitektur Link zu Überschrift Policy-as-Code: Prüft Gerätekonfigurationen gegen eine YAML-Sicherheitsrichtlinie (SSHv2, Telnet-Sperre auf VTY, SNMPv3, Passwortverschlüsselung, NTP). Sichere Authentifizierung: SSH-Verbindung über Netmiko mittels Umgebungsvariablen statt Klartext-Passwörtern. Drift-Erkennung: Vergleicht aktive Konfigurationen mit Git-Snapshots per Unified Diff und protokolliert Änderungen automatisch.">
+
+<meta property="og:url" content="http://localhost:1313/de/projects/">
+	<meta property="og:site_name" content="My$t1cH@cKs">
+	<meta property="og:title" content="Projekte">
+	<meta property="og:description" content="🛡 Automatisierter Netzwerk-Konfigurations- &amp; Compliance-Auditor Link zu Überschrift Tech-Stack: Python • Netmiko • YAML Policy-as-Code • GitOps • Linux
+Quellcode: Waruingi-Sid/Network-Automation-Auditor
+Problemstellung Link zu Überschrift Manuelle Konfigurationsprüfungen auf Switches, Firewalls und Access Points sind zeitaufwendig und übersehen oft unautorisierte Änderungen (Configuration Drift).
+Lösungsarchitektur Link zu Überschrift Policy-as-Code: Prüft Gerätekonfigurationen gegen eine YAML-Sicherheitsrichtlinie (SSHv2, Telnet-Sperre auf VTY, SNMPv3, Passwortverschlüsselung, NTP). Sichere Authentifizierung: SSH-Verbindung über Netmiko mittels Umgebungsvariablen statt Klartext-Passwörtern. Drift-Erkennung: Vergleicht aktive Konfigurationen mit Git-Snapshots per Unified Diff und protokolliert Änderungen automatisch.">
+	<meta property="og:locale" content="de">
+	<meta property="og:type" content="website">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/de/projects/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+<link rel="alternate" type="application/rss+xml" href="/de/projects/index.xml" title="My$t1cH@cKs" />
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/de/">
+      My$t1cH@cKs
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/de/about/">Über mich</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/de/posts/">Blog</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/de/projects/">Projekte</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/de/contact/">Kontakt</a>
+            </li>
+          
+        
+        
+          
+          
+          
+            
+              
+                <li class="navigation-item menu-separator">
+                  <span>|</span>
+                </li>
+                
+              
+              <li class="navigation-item">
+                <a href="/fr/projects/">Français</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/es/projects/">Español</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/sw/projects/">Kiswahili</a>
+              </li>
+            
+          
+            
+              
+              <li class="navigation-item">
+                <a href="/projects/">🇬🇧</a>
+              </li>
+            
+          
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container list">
+  <header>
+    <h1 class="title">
+      <a class="title-link" href="http://localhost:1313/de/projects/">Projekte</a>
+    </h1>
+  </header>
+  <h2 id="-automatisierter-netzwerk-konfigurations---compliance-auditor">
+  🛡 Automatisierter Netzwerk-Konfigurations- &amp; Compliance-Auditor
+  <a class="heading-link" href="#-automatisierter-netzwerk-konfigurations---compliance-auditor">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link zu Überschrift"></i>
+    <span class="sr-only">Link zu Überschrift</span>
+  </a>
+</h2>
+<p><strong>Tech-Stack:</strong> Python • Netmiko • YAML Policy-as-Code • GitOps • Linux<br>
+<strong>Quellcode:</strong> <a href="https://https://github.com"  class="external-link" target="_blank" rel="noopener">Waruingi-Sid/Network-Automation-Auditor</a></p>
+<h3 id="problemstellung">
+  Problemstellung
+  <a class="heading-link" href="#problemstellung">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link zu Überschrift"></i>
+    <span class="sr-only">Link zu Überschrift</span>
+  </a>
+</h3>
+<p>Manuelle Konfigurationsprüfungen auf Switches, Firewalls und Access Points sind zeitaufwendig und übersehen oft unautorisierte Änderungen (Configuration Drift).</p>
+<h3 id="lösungsarchitektur">
+  Lösungsarchitektur
+  <a class="heading-link" href="#l%c3%b6sungsarchitektur">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link zu Überschrift"></i>
+    <span class="sr-only">Link zu Überschrift</span>
+  </a>
+</h3>
+<ol>
+<li><strong>Policy-as-Code:</strong> Prüft Gerätekonfigurationen gegen eine YAML-Sicherheitsrichtlinie (SSHv2, Telnet-Sperre auf VTY, SNMPv3, Passwortverschlüsselung, NTP).</li>
+<li><strong>Sichere Authentifizierung:</strong> SSH-Verbindung über <strong>Netmiko</strong> mittels Umgebungsvariablen statt Klartext-Passwörtern.</li>
+<li><strong>Drift-Erkennung:</strong> Vergleicht aktive Konfigurationen mit Git-Snapshots per Unified Diff und protokolliert Änderungen automatisch.</li>
+</ol>
+
+  <ul>
+    
+  </ul>
+  
+
+
+
+
+
+
+</section>
+
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+      2019 -
+    
+    2026
+     Waruingi Sidney 
+    ·
+    
+    Gestaltet mit <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+
+</html>
