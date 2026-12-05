@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Thu, 13 Jul 2023 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Network Automation &amp; Security Compliance Auditor</title>
+				<link>http://localhost:1313/projects/network-automation-auditor/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/network-automation-auditor/</guid>
+				<description>Automated SSH configuration auditor and drift-detection engine built with Python, Netmiko, and YAML policy-as-code.</description>
+			</item>
 			<item>
 				<title>Markdown Syntax Guide</title>
 				<link>http://localhost:1313/posts/markdown-syntax/</link>
@@ -81,7 +88,7 @@
 				<link>http://localhost:1313/about/</link>
 				<pubDate>Thu, 28 Feb 2019 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/about/</guid>
-				<description>&lt;p&gt;Written in Go, Hugo is an open source static site generator available under the &lt;a href=&#34;https://github.com/gohugoio/hugo/blob/master/LICENSE&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Apache Licence 2.0.&lt;/a&gt; Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.&lt;/p&gt;&#xA;&lt;p&gt;Hugo makes use of a variety of open source projects including:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/yuin/goldmark&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/yuin/goldmark&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/alecthomas/chroma&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/alecthomas/chroma&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/muesli/smartcrop&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/muesli/smartcrop&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/spf13/cobra&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/spf13/cobra&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/spf13/viper&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/spf13/viper&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Hugo is ideal for blogs, corporate websites, creative portfolios, online magazines, single page applications or even a website with thousands of pages.&lt;/p&gt;</description>
+				<description>&lt;p&gt;I help organizations build, secure, and maintain IT infrastructure that protects their operations, revenue, and reputation.&#xA;With 9+ years of hands-on experience spanning hotels, airlines, telecom, and enterprise environments, I bring a rare combination: the technical depth of a senior infrastructure engineer, and the strategic clarity of a consultant who can translate complex IT risk into business-language decisions.&lt;/p&gt;&#xA;&lt;p&gt;What I do:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Cybersecurity advisory — assessing vulnerabilities, hardening networks, and building security posture from the ground up&lt;/li&gt;&#xA;&lt;li&gt;IT infrastructure design and support — networks, CCTV, VoIP/telephony, servers, and end-user systems&lt;/li&gt;&#xA;&lt;li&gt;Managed IT services — acting as a virtual IT department for SMEs that can&amp;rsquo;t afford full-time senior IT staff&lt;/li&gt;&#xA;&lt;li&gt;IT consulting — independent assessments, technology roadmaps, and vendor advisory&#xA;Environments I&amp;rsquo;ve operated in:&lt;/li&gt;&#xA;&lt;li&gt;24/7 hospitality (CityBlue Hotels) — where downtime costs real money and guests don&amp;rsquo;t wait&lt;/li&gt;&#xA;&lt;li&gt;Regulated aviation IT (Kenya Airways / Amadeus systems) — zero tolerance for error&lt;/li&gt;&#xA;&lt;li&gt;High-volume telecom (Safaricom) — customer-critical infrastructure at scale&lt;/li&gt;&#xA;&lt;li&gt;Enterprise IT services (Computech) — SLA-driven, multi-client managed support&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;My differentiator: I don&amp;rsquo;t just fix problems. I document them, systematize the fix, and make sure they don&amp;rsquo;t recur. I&amp;rsquo;ve built SOPs, trained staff, and delivered clean handovers — the kind of work that makes organizations more resilient long after I leave.&#xA;Currently available for:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Contact</title>

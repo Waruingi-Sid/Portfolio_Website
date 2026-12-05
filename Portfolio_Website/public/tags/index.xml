@@ -10,9 +10,44 @@
 		
 		
 		
-			<lastBuildDate>Thu, 13 Jul 2023 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>DevSecOps</title>
+				<link>http://localhost:1313/tags/devsecops/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/devsecops/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>GitOps</title>
+				<link>http://localhost:1313/tags/gitops/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/gitops/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Netmiko</title>
+				<link>http://localhost:1313/tags/netmiko/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/netmiko/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Network Security</title>
+				<link>http://localhost:1313/tags/network-security/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/network-security/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python</title>
+				<link>http://localhost:1313/tags/python/</link>
+				<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/python/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Css</title>
 				<link>http://localhost:1313/tags/css/</link>

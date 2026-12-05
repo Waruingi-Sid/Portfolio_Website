@@ -6,20 +6,25 @@ aliases = ["about-us", "about-hugo", "contact"]
 author = "Hugo Authors"
 +++
 
-Written in Go, Hugo is an open source static site generator available under the [Apache Licence 2.0.](https://github.com/gohugoio/hugo/blob/master/LICENSE) Hugo supports TOML, YAML and JSON data file types, Markdown and HTML content files and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification and support for Sass SCSS workflows.
+I help organizations build, secure, and maintain IT infrastructure that protects their operations, revenue, and reputation.
+With 9+ years of hands-on experience spanning hotels, airlines, telecom, and enterprise environments, I bring a rare combination: the technical depth of a senior infrastructure engineer, and the strategic clarity of a consultant who can translate complex IT risk into business-language decisions.
 
-Hugo makes use of a variety of open source projects including:
+What I do:
+ -  Cybersecurity advisory — assessing vulnerabilities, hardening networks, and building security posture from the ground up
+ -  IT infrastructure design and support — networks, CCTV, VoIP/telephony, servers, and end-user systems
+ -  Managed IT services — acting as a virtual IT department for SMEs that can't afford full-time senior IT staff
+ -  IT consulting — independent assessments, technology roadmaps, and vendor advisory
+Environments I've operated in:
+ -  24/7 hospitality (CityBlue Hotels) — where downtime costs real money and guests don't wait
+ -  Regulated aviation IT (Kenya Airways / Amadeus systems) — zero tolerance for error
+ -  High-volume telecom (Safaricom) — customer-critical infrastructure at scale
+ -  Enterprise IT services (Computech) — SLA-driven, multi-client managed support
 
-* https://github.com/yuin/goldmark
-* https://github.com/alecthomas/chroma
-* https://github.com/muesli/smartcrop
-* https://github.com/spf13/cobra
-* https://github.com/spf13/viper
+My differentiator: I don't just fix problems. I document them, systematize the fix, and make sure they don't recur. I've built SOPs, trained staff, and delivered clean handovers — the kind of work that makes organizations more resilient long after I leave.
+Currently available for:
+ -  Remote IT consulting & cybersecurity advisory engagements (global)
+ -  Senior IT infrastructure roles (on-site or remote)
+ -  Managed Service Provider (MSP) partnerships
+ -  International contract opportunities
 
-Hugo is ideal for blogs, corporate websites, creative portfolios, online magazines, single page applications or even a website with thousands of pages.
-
-Hugo is for people who want to hand code their own website without worrying about setting up complicated runtimes, dependencies and databases.
-
-Websites built with Hugo are extremely fast, secure and can be deployed anywhere including, AWS, GitHub Pages, Heroku, Netlify and any other hosting provider.
-
-Learn more and contribute on [GitHub](https://github.com/gohugoio).
+Certifications: NSE 2 (Fortinet) | CCNA/CCNP (Cisco) | Cybersecurity & IoT (Cisco) | CompTIA Security+ (In Progress)
