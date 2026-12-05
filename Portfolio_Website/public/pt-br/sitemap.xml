@@ -19,26 +19,26 @@
     <lastmod>2023-07-13T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
-                href="http://localhost:1313/pt-br/categories/"
+                hreflang="en"
+                href="http://localhost:1313/categories/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/categories/"
+                hreflang="pt-br"
+                href="http://localhost:1313/pt-br/categories/"
                 />
   </url><url>
     <loc>http://localhost:1313/pt-br/tags/css/</loc>
     <lastmod>2023-07-13T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
-                href="http://localhost:1313/pt-br/tags/css/"
+                hreflang="en"
+                href="http://localhost:1313/tags/css/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/tags/css/"
+                hreflang="pt-br"
+                href="http://localhost:1313/pt-br/tags/css/"
                 />
   </url><url>
     <loc>http://localhost:1313/pt-br/categories/demonstra%C3%A7%C3%A3o-do-tema/</loc>
@@ -116,13 +116,13 @@
     <lastmod>2023-07-13T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/posts/"
+                hreflang="pt-br"
+                href="http://localhost:1313/pt-br/posts/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
-                href="http://localhost:1313/pt-br/posts/"
+                hreflang="en"
+                href="http://localhost:1313/posts/"
                 />
   </url><url>
     <loc>http://localhost:1313/pt-br/authors/programador-solit%C3%A1rio/</loc>
@@ -239,13 +239,13 @@
     <lastmod>2023-07-07T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/tags/emoji/"
+                hreflang="pt-br"
+                href="http://localhost:1313/pt-br/tags/emoji/"
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="pt-br"
-                href="http://localhost:1313/pt-br/tags/emoji/"
+                hreflang="en"
+                href="http://localhost:1313/tags/emoji/"
                 />
   </url><url>
     <loc>http://localhost:1313/pt-br/posts/emoji-support/</loc>
