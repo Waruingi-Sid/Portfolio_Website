@@ -1,0 +1,40 @@
+<nav class="navigation">
+  <section class="container">
+    {{ with .Site }}
+    <a class="navigation-title" href="{{ absLangURL "" }}">
+      {{ .Title }}
+    </a>
+    {{ end }}
+    {{ if or .Site.Menus.main hugo.IsMultilingual }}
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        {{ with .Site.Menus.main}}
+          {{ range sort . }}
+            <li class="navigation-item">
+              <a class="navigation-link {{ .Params.class }}" href="{{ index (apply (slice .URL) (.Params.urlFunc | default "relLangURL") ".") 0 }}">{{ .Name }}</a>
+            </li>
+          {{ end }}
+        {{ end }}
+        {{ if hugo.IsMultilingual }}
+          <li class="navigation-item menu-separator">
+            <span>|</span>
+          </li>
+          <li class="navigation-item">
+            <select aria-label="Language Switcher" onchange="window.location.href=this.value" style="background: transparent; color: inherit; border: 1px solid rgba(128,128,128,0.4); border-radius: 4px; padding: 2px 6px; font-size: 1.5rem; cursor: pointer;">
+              {{ $currentLang := .Site.Language.Lang }}
+              {{ $translations := default .Site.Home.AllTranslations .AllTranslations }}
+              {{ range $translations }}
+                <option value="{{ .RelPermalink }}" {{ if eq .Language.Lang $currentLang }}selected{{ end }} style="background: #212121; color: #dadada;">
+                  {{ .Language.LanguageName | emojify }} {{ upper .Language.Lang }}
+                </option>
+              {{ end }}
+            </select>
+          </li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </section>
+</nav>
