@@ -11,5 +11,19 @@
 		
 		
 			<atom:link href="http://localhost:1313/de/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Kontakt</title>
+				<link>http://localhost:1313/de/contact/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/de/contact/</guid>
+				<description>&lt;p&gt;Folgen Sie mir auf GitHub: &lt;a href=&#34;https://https://github.com&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://https://github.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;E-Mail: &lt;a href=&#34;mailto:Sidwaruingi@gmail.com&#34; &gt;Sidwaruingi@gmail.com&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Über mich</title>
+				<link>http://localhost:1313/de/about/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/de/about/</guid>
+				<description>&lt;p&gt;Ich unterstütze Unternehmen dabei, IT-Infrastrukturen aufzubauen, abzusichern und zu betreiben, die Geschäftsprozesse, Umsätze und Reputation schützen. Mit über 9 Jahren Praxiserfahrung in Hotellerie, Luftfahrt, Telekommunikation und Enterprise-Umgebungen verbinde ich tiefes Infrastruktur-Engineering mit strategischer IT-Beratung.&lt;/p&gt;&#xA;&lt;h3 id=&#34;meine-schwerpunkte&#34;&gt;&#xA;  Meine Schwerpunkte:&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#meine-schwerpunkte&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link zu Überschrift&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link zu Überschrift&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Cybersecurity-Beratung&lt;/strong&gt; — Schwachstellenanalyse, Netzwerk-Härtung und Aufbau einer resilienten Sicherheitsarchitektur.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;IT-Infrastrukturdesign &amp;amp; Support&lt;/strong&gt; — Netzwerke, CCTV, VoIP/TK-Anlagen, Server und Endgerätesysteme.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Managed IT Services&lt;/strong&gt; — externe IT-Abteilung für mittelständische Unternehmen.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;IT-Consulting&lt;/strong&gt; — unabhängige Audits, Technologie-Roadmaps und Herstellerberatung.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
 	</channel>
 </rss>

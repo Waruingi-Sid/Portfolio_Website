@@ -29,7 +29,12 @@
                 href="http://localhost:1313/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/authors/</loc>
+    <loc>http://localhost:1313/fr/authors/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/authors/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -51,7 +56,12 @@
                 href="http://localhost:1313/authors/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/categories/</loc>
+    <loc>http://localhost:1313/fr/categories/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/categories/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -154,7 +164,12 @@
                 href="http://localhost:1313/projects/"
                 />
   </url><url>
-    <loc>http://localhost:1313/es/series/</loc>
+    <loc>http://localhost:1313/fr/series/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/series/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"

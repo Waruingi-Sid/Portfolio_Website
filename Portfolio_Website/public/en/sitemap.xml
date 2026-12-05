@@ -55,6 +55,11 @@
     <lastmod>2023-07-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/series/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="es"
                 href="http://localhost:1313/es/series/"
                 />
@@ -90,6 +95,11 @@
     <lastmod>2023-01-05T01:15:52+01:00</lastmod>
     <xhtml:link
                 rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/authors/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="es"
                 href="http://localhost:1313/es/authors/"
                 />
@@ -117,6 +127,11 @@
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
     <lastmod>2023-01-04T23:21:18+01:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/fr/categories/"
+                />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
@@ -230,12 +245,6 @@
                 href="http://localhost:1313/contact/"
                 />
   </url><url>
-    <loc>http://localhost:1313/categories/demonstra%C3%A7%C3%A3o-do-tema/</loc>
-  </url><url>
-    <loc>http://localhost:1313/series/demonstra%C3%A7%C3%A3o-do-tema/</loc>
-  </url><url>
-    <loc>http://localhost:1313/authors/programador-solit%C3%A1rio/</loc>
-  </url><url>
     <loc>http://localhost:1313/projects/</loc>
     <xhtml:link
                 rel="alternate"
@@ -262,7 +271,5 @@
                 hreflang="en"
                 href="http://localhost:1313/projects/"
                 />
-  </url><url>
-    <loc>http://localhost:1313/categories/sintaxe/</loc>
   </url>
 </urlset>

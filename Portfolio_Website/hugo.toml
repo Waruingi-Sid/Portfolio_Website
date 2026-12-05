@@ -189,7 +189,7 @@ weight = 5
 url = "contact/"
 
 [languages.fr]
-label = "Français"
+label = "🇫🇷"
 weight = 2
 [languages.fr.params]
 info = ["Consultant IT & Conseiller en Cybersécurité | Spécialiste Infrastructures & Sécurité", "Environnements Hôteliers, Entreprises & Télécoms | Prêt pour le Télétravail & International"]
@@ -215,7 +215,7 @@ weight = 4
 url = "contact/"
 
 [languages.es]
-label = "Español"
+label = "🇪🇸"
 weight = 3
 [languages.es.params]
 info = ["Consultor de TI y Asesor de Ciberseguridad | Especialista en Infraestructura y Seguridad", "Entornos Hoteleros, Empresariales y Telecomunicaciones | Remoto y Global"]
@@ -241,7 +241,7 @@ weight = 4
 url = "contact/"
 
 [languages.de]
-label = "Deutsch"
+label = "🇩🇪"
 weight = 4
 [languages.de.params]
 info = ["IT-Berater & Cybersecurity-Advisor | Senior-Spezialist für Infrastruktur & Sicherheit", "Hotellerie, Enterprise & Telekommunikation | Remote-Ready & Global"]
@@ -267,7 +267,7 @@ weight = 4
 url = "contact/"
 
 [languages.sw]
-label = "Kiswahili"
+label = "🇰🇪"
 weight = 5
 [languages.sw.params]
 info = ["Mshauri wa TEHAMA na Usalama wa Mtandao | Mtaalamu Mkuu wa Miundombinu na Usalama", "Hoteli, Makampuni na Mawasiliano | Tayari kwa Kazi za Mbali na Kimataifa"]
