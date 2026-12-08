@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>My$t1cH@cKs</title>
-		<link>http://localhost:1313/sw/</link>
+		<link>https://github.io/sw/</link>
 		<description>Recent content on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>sw</language>
@@ -10,19 +10,19 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/sw/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.io/sw/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Kuhusu</title>
-				<link>http://localhost:1313/sw/about/</link>
+				<link>https://github.io/sw/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/sw/about/</guid>
+				<guid>https://github.io/sw/about/</guid>
 				<description>&lt;p&gt;Ninasaidia mashirika kujenga, kulinda, na kudumisha miundombinu ya TEHAMA inayolinda shughuli zao, mapato, na sifa. Nikiwa na uzoefu wa zaidi ya miaka 9 katika sekta ya hoteli, usafiri wa anga, mawasiliano, na makampuni makubwa, ninaunganisha utaalamu wa kiufundi na ushauri wa kimkakati.&lt;/p&gt;&#xA;&lt;h3 id=&#34;ninachofanya&#34;&gt;&#xA;  Ninachofanya:&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#ninachofanya&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Ushauri wa usalama wa mtandao (Cybersecurity)&lt;/strong&gt; — kutathmini udhaifu, kuimarisha mitandao, na kujenga mifumo imara ya ulinzi.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Usanifu na usaidizi wa miundombinu ya TEHAMA&lt;/strong&gt; — mitandao, CCTV, mifumo ya simu za VoIP/PABX, seva, na mifumo ya watumiaji.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Huduma za TEHAMA zinazosimamiwa (Managed IT)&lt;/strong&gt; — kufanya kazi kama idara ya TEHAMA kwa biashara ndogo na za kati.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Ushauri wa teknolojia&lt;/strong&gt; — tathmini huru, mipango ya teknolojia, na ushauri wa watoa huduma.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>Wasiliana</title>
-				<link>http://localhost:1313/sw/contact/</link>
+				<link>https://github.io/sw/contact/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/sw/contact/</guid>
+				<guid>https://github.io/sw/contact/</guid>
 				<description>&lt;p&gt;Nifuate kwenye GitHub: &lt;a href=&#34;https://https://github.com&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://https://github.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Barua pepe: &lt;a href=&#34;mailto:Sidwaruingi@gmail.com&#34; &gt;Sidwaruingi@gmail.com&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>

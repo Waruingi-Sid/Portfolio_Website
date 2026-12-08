@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Posts on My$t1cH@cKs</title>
-		<link>http://localhost:1313/posts/</link>
+		<link>https://github.io/posts/</link>
 		<description>Recent content in Posts on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.io/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Measuring Dual-WAN ISP Health Accurately with SmokePing and Policy-Based Routing</title>
-				<link>http://localhost:1313/posts/dual-wan-smokeping-policy-routing/</link>
+				<link>https://github.io/posts/dual-wan-smokeping-policy-routing/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/posts/dual-wan-smokeping-policy-routing/</guid>
+				<guid>https://github.io/posts/dual-wan-smokeping-policy-routing/</guid>
 				<description>&lt;h2 id=&#34;the-problem-with-load-balanced-monitoring&#34;&gt;&#xA;  The Problem with Load-Balanced Monitoring&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#the-problem-with-load-balanced-monitoring&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;In enterprise and hospitality environments running Dual-WAN ISP uplinks (active-active load balancing or automatic failover), standard ICMP latency monitors often produce misleading metrics. When a monitoring probe sends pings to &lt;code&gt;1.1.1.1&lt;/code&gt; or &lt;code&gt;8.8.8.8&lt;/code&gt; through a load-balanced gateway, the firewall dynamically hashes sessions across &lt;strong&gt;WAN1&lt;/strong&gt; and &lt;strong&gt;WAN2&lt;/strong&gt;—masking packet loss or high jitter on a degraded secondary link until failover occurs.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Postmortem: Preventing Backup Storage Exhaustion on a Single-Disk Proxmox Hypervisor</title>
-				<link>http://localhost:1313/posts/proxmox-lvm-thin-backup-postmortem/</link>
+				<link>https://github.io/posts/proxmox-lvm-thin-backup-postmortem/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/posts/proxmox-lvm-thin-backup-postmortem/</guid>
+				<guid>https://github.io/posts/proxmox-lvm-thin-backup-postmortem/</guid>
 				<description>&lt;h2 id=&#34;background&#34;&gt;&#xA;  Background&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#background&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;When running a lightweight observability stack on a single-disk Proxmox VE hypervisor (&lt;code&gt;12 GiB RAM&lt;/code&gt;, &lt;code&gt;1 TB&lt;/code&gt; physical drive), storage layout decisions directly determine system resilience. Initially, scheduled &lt;code&gt;vzdump&lt;/code&gt; LXC backups wrote to Proxmox&amp;rsquo;s default &lt;code&gt;local&lt;/code&gt; directory (&lt;code&gt;/var/lib/vz/dump&lt;/code&gt;), sharing space with the &lt;code&gt;94 GB&lt;/code&gt; root filesystem (&lt;code&gt;pve-root&lt;/code&gt;).&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-happened&#34;&gt;&#xA;  What Happened&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#what-happened&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;During routine scheduled snapshot backups of four unprivileged LXC containers (&lt;code&gt;LibreNMS&lt;/code&gt;, &lt;code&gt;Prometheus&lt;/code&gt;, &lt;code&gt;SmokePing&lt;/code&gt;, and a self-hosted &lt;code&gt;ZeroTier&lt;/code&gt; controller), accumulated &lt;code&gt;.tar.zst&lt;/code&gt; archives exhausted &lt;code&gt;/var/lib/vz/dump&lt;/code&gt;, driving root filesystem usage to &lt;strong&gt;100%&lt;/strong&gt;.&lt;/p&gt;</description>
 			</item>
 	</channel>

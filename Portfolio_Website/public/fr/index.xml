@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>My$t1cH@cKs</title>
-		<link>http://localhost:1313/fr/</link>
+		<link>https://github.io/fr/</link>
 		<description>Recent content on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>fr</language>
@@ -10,19 +10,19 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/fr/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.io/fr/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>À propos</title>
-				<link>http://localhost:1313/fr/about/</link>
+				<link>https://github.io/fr/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/fr/about/</guid>
+				<guid>https://github.io/fr/about/</guid>
 				<description>&lt;p&gt;J&amp;rsquo;aide les organisations à concevoir, sécuriser et maintenir des infrastructures informatiques qui protègent leurs opérations, leurs revenus et leur réputation. Avec plus de 9 ans d&amp;rsquo;expérience pratique dans l&amp;rsquo;hôtellerie, l&amp;rsquo;aviation, les télécommunications et les environnements d&amp;rsquo;entreprise, j&amp;rsquo;allie l&amp;rsquo;expertise technique d&amp;rsquo;un ingénieur infrastructure senior à la vision stratégique d&amp;rsquo;un consultant.&lt;/p&gt;&#xA;&lt;h3 id=&#34;ce-que-je-fais-&#34;&gt;&#xA;  Ce que je fais :&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#ce-que-je-fais-&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Conseil en cybersécurité&lt;/strong&gt; — évaluation des vulnérabilités, durcissement des réseaux et renforcement de la posture de sécurité.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Conception et support d&amp;rsquo;infrastructure IT&lt;/strong&gt; — réseaux, vidéosurveillance (CCTV), téléphonie VoIP/PABX, serveurs et systèmes utilisateurs.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Services IT managés&lt;/strong&gt; — accompagnement stratégique et opérationnel pour les PME.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Conseil technologique&lt;/strong&gt; — audits indépendants, feuilles de route IT et conseil fournisseurs.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>Contact</title>
-				<link>http://localhost:1313/fr/contact/</link>
+				<link>https://github.io/fr/contact/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/fr/contact/</guid>
+				<guid>https://github.io/fr/contact/</guid>
 				<description>&lt;p&gt;Retrouvez mes projets sur GitHub : &lt;a href=&#34;https://https://github.com&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://https://github.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;E-mail : &lt;a href=&#34;mailto:Sidwaruingi@gmail.com&#34; &gt;Sidwaruingi@gmail.com&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>

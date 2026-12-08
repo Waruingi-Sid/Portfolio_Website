@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Projets on My$t1cH@cKs</title>
-		<link>http://localhost:1313/fr/projects/</link>
+		<link>https://github.io/fr/projects/</link>
 		<description>Recent content in Projets on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>fr</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/fr/projects/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.io/fr/projects/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

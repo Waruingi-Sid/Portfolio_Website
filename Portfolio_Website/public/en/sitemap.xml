@@ -2,264 +2,264 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/tags/dual-wan/</loc>
+    <loc>https://github.io/tags/dual-wan/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/firewall/</loc>
+    <loc>https://github.io/tags/firewall/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/infrastructure/</loc>
+    <loc>https://github.io/tags/infrastructure/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/linux/</loc>
+    <loc>https://github.io/tags/linux/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/lvm/</loc>
+    <loc>https://github.io/tags/lvm/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/dual-wan-smokeping-policy-routing/</loc>
+    <loc>https://github.io/posts/dual-wan-smokeping-policy-routing/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="http://localhost:1313/fr/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="es"
-                href="http://localhost:1313/es/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="de"
-                href="http://localhost:1313/de/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="sw"
-                href="http://localhost:1313/sw/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/tags/networking/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/observability/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/postmortem/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/proxmox-lvm-thin-backup-postmortem/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/proxmox/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/smokeping/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/storage/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://github.io/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/tags/"
+                href="https://github.io/fr/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/tags/"
+                href="https://github.io/es/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/tags/"
+                href="https://github.io/de/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/tags/"
+                href="https://github.io/sw/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/tags/"
+                href="https://github.io/"
                 />
   </url><url>
-    <loc>http://localhost:1313/about/</loc>
+    <loc>https://github.io/tags/networking/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/observability/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/postmortem/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/posts/proxmox-lvm-thin-backup-postmortem/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/posts/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/proxmox/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/smokeping/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/storage/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://github.io/tags/</loc>
+    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/about/"
+                href="https://github.io/fr/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/about/"
+                href="https://github.io/es/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/about/"
+                href="https://github.io/de/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/about/"
+                href="https://github.io/sw/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/about/"
+                href="https://github.io/tags/"
                 />
   </url><url>
-    <loc>http://localhost:1313/authors/</loc>
+    <loc>https://github.io/about/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/authors/"
+                href="https://github.io/fr/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/authors/"
+                href="https://github.io/es/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/authors/"
+                href="https://github.io/de/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/authors/"
+                href="https://github.io/sw/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/authors/"
+                href="https://github.io/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://github.io/authors/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/categories/"
+                href="https://github.io/fr/authors/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/categories/"
+                href="https://github.io/es/authors/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/categories/"
+                href="https://github.io/de/authors/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/categories/"
+                href="https://github.io/sw/authors/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/categories/"
+                href="https://github.io/authors/"
                 />
   </url><url>
-    <loc>http://localhost:1313/contact/</loc>
+    <loc>https://github.io/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/contact/"
+                href="https://github.io/fr/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/contact/"
+                href="https://github.io/es/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/contact/"
+                href="https://github.io/de/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/contact/"
+                href="https://github.io/sw/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/contact/"
+                href="https://github.io/categories/"
                 />
   </url><url>
-    <loc>http://localhost:1313/projects/</loc>
+    <loc>https://github.io/contact/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/projects/"
+                href="https://github.io/fr/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/projects/"
+                href="https://github.io/es/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/projects/"
+                href="https://github.io/de/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/projects/"
+                href="https://github.io/sw/contact/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/projects/"
+                href="https://github.io/contact/"
                 />
   </url><url>
-    <loc>http://localhost:1313/series/</loc>
+    <loc>https://github.io/projects/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="http://localhost:1313/fr/series/"
+                href="https://github.io/fr/projects/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="es"
-                href="http://localhost:1313/es/series/"
+                href="https://github.io/es/projects/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="de"
-                href="http://localhost:1313/de/series/"
+                href="https://github.io/de/projects/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="sw"
-                href="http://localhost:1313/sw/series/"
+                href="https://github.io/sw/projects/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/series/"
+                href="https://github.io/projects/"
+                />
+  </url><url>
+    <loc>https://github.io/series/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="https://github.io/fr/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="es"
+                href="https://github.io/es/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://github.io/de/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="sw"
+                href="https://github.io/sw/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://github.io/series/"
                 />
   </url>
 </urlset>
