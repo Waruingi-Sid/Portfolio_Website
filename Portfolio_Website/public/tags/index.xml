@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on My$t1cH@cKs</title>
-		<link>https://github.io/tags/</link>
+		<link>https://waruingi-sid.github.io/Portfolio_Website/tags/</link>
 		<description>Recent content in Tags on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>en</language>
@@ -12,82 +12,82 @@
 		
 			<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
-			<atom:link href="https://github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://waruingi-sid.github.io/Portfolio_Website/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Dual-Wan</title>
-				<link>https://github.io/tags/dual-wan/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/dual-wan/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/dual-wan/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/dual-wan/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Firewall</title>
-				<link>https://github.io/tags/firewall/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/firewall/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/firewall/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/firewall/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Infrastructure</title>
-				<link>https://github.io/tags/infrastructure/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/infrastructure/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/infrastructure/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/infrastructure/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Linux</title>
-				<link>https://github.io/tags/linux/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/linux/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/linux/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/linux/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Lvm</title>
-				<link>https://github.io/tags/lvm/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/lvm/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/lvm/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/lvm/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Networking</title>
-				<link>https://github.io/tags/networking/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/networking/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/networking/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/networking/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Observability</title>
-				<link>https://github.io/tags/observability/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/observability/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/observability/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/observability/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Postmortem</title>
-				<link>https://github.io/tags/postmortem/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/postmortem/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/postmortem/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/postmortem/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Proxmox</title>
-				<link>https://github.io/tags/proxmox/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/proxmox/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/proxmox/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/proxmox/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Smokeping</title>
-				<link>https://github.io/tags/smokeping/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/smokeping/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/smokeping/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/smokeping/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Storage</title>
-				<link>https://github.io/tags/storage/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/tags/storage/</link>
 				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>https://github.io/tags/storage/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/tags/storage/</guid>
 				<description></description>
 			</item>
 	</channel>

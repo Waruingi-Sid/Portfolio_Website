@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>My$t1cH@cKs</title>
-		<link>https://github.io/es/</link>
+		<link>https://waruingi-sid.github.io/Portfolio_Website/es/</link>
 		<description>Recent content on My$t1cH@cKs</description>
 		<generator>Hugo</generator>
 		<language>es</language>
@@ -10,19 +10,19 @@
 		
 		
 		
-			<atom:link href="https://github.io/es/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://waruingi-sid.github.io/Portfolio_Website/es/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Contacto</title>
-				<link>https://github.io/es/contact/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/es/contact/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://github.io/es/contact/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/es/contact/</guid>
 				<description>&lt;p&gt;Sígueme en GitHub: &lt;a href=&#34;https://https://github.com&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://https://github.com&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Correo electrónico: &lt;a href=&#34;mailto:Sidwaruingi@gmail.com&#34; &gt;Sidwaruingi@gmail.com&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Sobre mí</title>
-				<link>https://github.io/es/about/</link>
+				<link>https://waruingi-sid.github.io/Portfolio_Website/es/about/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://github.io/es/about/</guid>
+				<guid>https://waruingi-sid.github.io/Portfolio_Website/es/about/</guid>
 				<description>&lt;p&gt;Ayudo a las organizaciones a diseñar, proteger y mantener infraestructuras de TI que resguardan sus operaciones, ingresos y reputación. Con más de 9 años de experiencia práctica en hotelería, aviación, telecomunicaciones y entornos empresariales, combino la profundidad técnica de un ingeniero senior con la claridad estratégica de un consultor.&lt;/p&gt;&#xA;&lt;h3 id=&#34;lo-que-hago&#34;&gt;&#xA;  Lo que hago:&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#lo-que-hago&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Asesoría en ciberseguridad&lt;/strong&gt; — evaluación de vulnerabilidades, fortalecimiento de redes y mejora de la postura de seguridad.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Diseño y soporte de infraestructura de TI&lt;/strong&gt; — redes, CCTV, telefonía VoIP/PABX, servidores y sistemas de usuario final.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Servicios de TI gestionados&lt;/strong&gt; — departamento de TI virtual para pymes.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Consultoría tecnológica&lt;/strong&gt; — evaluaciones independientes, hojas de ruta y asesoría de proveedores.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>
