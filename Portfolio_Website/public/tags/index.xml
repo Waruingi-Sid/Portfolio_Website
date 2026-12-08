@@ -10,35 +10,84 @@
 		
 		
 		
-			<lastBuildDate>Sat, 08 Jul 2023 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Css</title>
-				<link>http://localhost:1313/tags/css/</link>
-				<pubDate>Sat, 08 Jul 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/css/</guid>
+				<title>Dual-Wan</title>
+				<link>http://localhost:1313/tags/dual-wan/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/dual-wan/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Html</title>
-				<link>http://localhost:1313/tags/html/</link>
-				<pubDate>Sat, 08 Jul 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/html/</guid>
+				<title>Firewall</title>
+				<link>http://localhost:1313/tags/firewall/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/firewall/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Hugo</title>
-				<link>http://localhost:1313/tags/hugo/</link>
-				<pubDate>Sat, 08 Jul 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/hugo/</guid>
+				<title>Infrastructure</title>
+				<link>http://localhost:1313/tags/infrastructure/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/infrastructure/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Markdown</title>
-				<link>http://localhost:1313/tags/markdown/</link>
-				<pubDate>Sat, 08 Jul 2023 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/tags/markdown/</guid>
+				<title>Linux</title>
+				<link>http://localhost:1313/tags/linux/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/linux/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Lvm</title>
+				<link>http://localhost:1313/tags/lvm/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/lvm/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Networking</title>
+				<link>http://localhost:1313/tags/networking/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/networking/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Observability</title>
+				<link>http://localhost:1313/tags/observability/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/observability/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Postmortem</title>
+				<link>http://localhost:1313/tags/postmortem/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/postmortem/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Proxmox</title>
+				<link>http://localhost:1313/tags/proxmox/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/proxmox/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Smokeping</title>
+				<link>http://localhost:1313/tags/smokeping/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/smokeping/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Storage</title>
+				<link>http://localhost:1313/tags/storage/</link>
+				<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/storage/</guid>
 				<description></description>
 			</item>
 	</channel>

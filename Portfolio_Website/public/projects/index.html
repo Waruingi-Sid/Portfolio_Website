@@ -36,7 +36,7 @@ Manual configuration reviews across enterprise switches, firewalls, and access p
   
 
 I engineered a CLI-driven security auditing and drift-tracking engine that:">
-<meta name="keywords" content="blog,developer,personal">
+<meta name="keywords" content="cybersecurity,infrastructure,networking,proxmox,consulting,waruingi sidney">
 
 
 
@@ -237,6 +237,37 @@ Solution Architecture Link to heading I engineered a CLI-driven security auditin
 </ol>
 <hr>
 <p><em>More projects coming soon: Multi-Layer IT Infrastructure Monitoring Stack &amp; Segmented Enterprise Firewall/VLAN Architecture.</em></p>
+<hr>
+<h3 id="-multi-layer-it-infrastructure-monitoring--resilience-stack">
+  📊 Multi-Layer IT Infrastructure Monitoring &amp; Resilience Stack
+  <a class="heading-link" href="#-multi-layer-it-infrastructure-monitoring--resilience-stack">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h3>
+<p><strong>Tech Stack:</strong> Proxmox VE • LXC • LibreNMS • Prometheus • SmokePing • ZeroTier • Linux Networking • GitHub Actions (<code>gitleaks</code>)<br>
+<strong>Source Code:</strong> <a href="https://github.com"  class="external-link" target="_blank" rel="noopener">Waruingi-Sid/IT-Monitoring</a></p>
+<h4 id="problem-statement-1">
+  Problem Statement
+  <a class="heading-link" href="#problem-statement-1">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h4>
+<p>Single-point monitoring tools fail to capture both device-level SNMP health and per-ISP WAN jitter/packet loss, while unisolated backup targets risk exhausting hypervisor root storage during routine snapshots.</p>
+<h4 id="solution-architecture-1">
+  Solution Architecture
+  <a class="heading-link" href="#solution-architecture-1">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h4>
+<p>I architected and documented a lightweight, fault-tolerant observability stack on Proxmox VE:</p>
+<ol>
+<li><strong>Multi-Layer Telemetry:</strong> Deployed unprivileged LXC containers for <strong>LibreNMS</strong> (SNMP polling &amp; centralized <code>UDP/514</code> Syslog ingestion across firewalls, controllers, and access points), <strong>Prometheus</strong> (<code>15s</code> metric scraping + <code>pve-exporter</code>), and <strong>SmokePing</strong> (pinned to individual WAN uplinks via firewall Policy-Based Routing).</li>
+<li><strong>Self-Healing Host Networking &amp; Zero-Trust Access:</strong> Engineered metric-based wired-to-wireless failover (<code>nic1</code> metric <code>100</code> -&gt; <code>wlp3s0</code> metric <code>200</code>), host NAT isolation, and out-of-band management via Tailscale and a self-hosted ZeroTier controller.</li>
+<li><strong>Storage Resilience &amp; Automated Secret Guardrails:</strong> Isolated <code>vzdump</code> snapshots onto a dedicated <code>400 GB</code> LVM-thin volume with <code>is_mountpoint yes</code> guardrails, Architecture Decision Records (ADRs), operational runbooks, and pre-commit + GitHub Actions <code>gitleaks</code> sanitization checks.</li>
+</ol>
 
   <ul>
     
