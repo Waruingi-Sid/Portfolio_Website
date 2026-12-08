@@ -1,6 +1,6 @@
 +++
 title = "About"
-description = "IT Consultant & Cybersecurity Advisor | Senior Infrastructure & Security Specialist"
+description = "Waruingi Sidney — IT Consultant & Cybersecurity Advisor | Senior Infrastructure & Security Specialist"
 slug = "about"
 +++
 
