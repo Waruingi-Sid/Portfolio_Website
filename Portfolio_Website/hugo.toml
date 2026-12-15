@@ -24,9 +24,9 @@ unsafe = true
 [params]
 author = "Waruingi Sidney"
 # license = '<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA-4.0</a>'
-description = "John Doe's personal website"
+description = "Waruingi Sidney — IT Infrastructure & Cybersecurity Consultant"
 keywords = "cybersecurity,infrastructure,networking,proxmox,consulting,waruingi sidney"
-info = ["IT Consultant & Cybersecurity Advisor | Senior Infrastructure & Security Specialist Hospitality | Enterprise & Telecom Environments | Remote-Ready & Global."]
+info = ["IT Infrastructure & Cybersecurity Consultant", "Hospitality, Enterprise & Telecom Environments · Remote-Ready & Global"]
 avatarURL = "images/avatar.jpg"
 #gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
@@ -46,7 +46,7 @@ hideColorSchemeToggle = false
 # Series see also post count
 maxSeeAlsoItems = 5
 # Custom CSS
-customCSS = []
+customCSS = ["css/custom.css"]
 # Custom SCSS, file path is relative to Hugo's asset folder (default: {your project root}/assets)
 customSCSS = []
 
@@ -169,7 +169,7 @@ url = "https://www.linkedin.com/in/sidney-waruingi-/"
 languageName = ":uk:"
 
 [[languages.en.menu.main]]
-name = "About"
+name = "Whoami"
 weight = 1
 url = "about/"
 

@@ -1,0 +1,38 @@
+{{ define "content" }}
+  <section class="container centered">
+    <div class="about">
+      {{ partialCached "home/avatar.html" . }}
+      {{ partialCached "home/author.html" . }}
+
+      <div class="hero-cta-group">
+        <a class="hero-cta-btn primary" href="{{ "posts/" | relLangURL }}">
+          <i class="fa-solid fa-terminal"></i> Read the Blog
+        </a>
+        <a class="hero-cta-btn secondary" href="{{ "projects/" | relLangURL }}">
+          <i class="fa-solid fa-diagram-project"></i> View Projects
+        </a>
+        <a class="hero-cta-btn secondary" href="https://github.com/Waruingi-Sid" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i> GitHub Labs
+        </a>
+      </div>
+
+      {{ partialCached "home/social.html" . }}
+
+      {{ $posts := where site.RegularPages "Section" "posts" }}
+      {{ if gt (len $posts) 0 }}
+      <div class="home-latest-posts">
+        <h2>Latest posts</h2>
+        <ul class="home-post-list">
+          {{ range first 5 $posts }}
+          <li class="home-post-item">
+            <a class="home-post-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <span class="home-post-date">{{ .Date.Format "January 2, 2006" }}</span>
+          </li>
+          {{ end }}
+        </ul>
+        <a class="home-all-posts" href="{{ "posts/" | relLangURL }}">All posts &rarr;</a>
+      </div>
+      {{ end }}
+    </div>
+  </section>
+{{ end }}
