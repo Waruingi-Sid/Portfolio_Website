@@ -17,10 +17,6 @@ I engineered a CLI-driven security auditing and drift-tracking engine that:
 
 ---
 
-*More projects coming soon: Multi-Layer IT Infrastructure Monitoring Stack & Segmented Enterprise Firewall/VLAN Architecture.*
-
----
-
 ### 📊 Multi-Layer IT Infrastructure Monitoring & Resilience Stack
 
 **Tech Stack:** Proxmox VE • LXC • LibreNMS • Prometheus • SmokePing • ZeroTier • Linux Networking • GitHub Actions (`gitleaks`)  
@@ -35,3 +31,11 @@ I architected and documented a lightweight, fault-tolerant observability stack o
 1. **Multi-Layer Telemetry:** Deployed unprivileged LXC containers for **LibreNMS** (SNMP polling & centralized `UDP/514` Syslog ingestion across firewalls, controllers, and access points), **Prometheus** (`15s` metric scraping + `pve-exporter`), and **SmokePing** (pinned to individual WAN uplinks via firewall Policy-Based Routing).
 2. **Self-Healing Host Networking & Zero-Trust Access:** Engineered metric-based wired-to-wireless failover (`nic1` metric `100` -> `wlp3s0` metric `200`), host NAT isolation, and out-of-band management via Tailscale and a self-hosted ZeroTier controller.
 3. **Storage Resilience & Automated Secret Guardrails:** Isolated `vzdump` snapshots onto a dedicated `400 GB` LVM-thin volume with `is_mountpoint yes` guardrails, Architecture Decision Records (ADRs), operational runbooks, and pre-commit + GitHub Actions `gitleaks` sanitization checks.
+
+---
+
+## 🔐 Enterprise VLAN Segmentation & Guest Isolation
+**Stack:** Sophos Firewall • Omada SDN • D-Link L2 • 802.1Q Trunks • Bash  
+**Repo:** [VLAN-Segmentation-Guest-Isolation](https://github.com/Waruingi-Sid/VLAN-Segmentation-Guest-Isolation)
+
+Designed a zero-outage migration from a flat LAN to six isolated VLANs (`MGMT`, `SERVERS-PRINT`, `CORP-STAFF`, `VOICE-VOIP`, `IOT-CCTV`, and `GUEST-WIFI`). Centralized DHCP and top-down RFC1918 `DROP` ACLs on Sophos Firewall while configuring native `VLAN 10` 802.1Q trunks across Omada and D-Link switches, backed by ADRs, a cutover runbook, and an automated Bash isolation audit script.
